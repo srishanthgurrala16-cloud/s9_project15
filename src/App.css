@@ -1,0 +1,154 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+/* Global adjustments */
+body {
+  background-color: #f8f9fa;
+}
+
+/* dark login page theme */
+.login-page {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100vh;
+  width: 100vw;
+  background: url('/assets/starfield.jpg') center/cover no-repeat, radial-gradient(circle at center, #000, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  background: rgba(20, 20, 40, 0.95);
+  border-radius: 0.75rem;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
+  color: #fff;
+}
+
+.login-card h2 {
+  text-align: center;
+  color: #00ffff;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px #0ff;
+  margin-bottom: 0.5rem;
+}
+
+.login-card p {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.login-card .form-control {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: #fff;
+}
+.login-card .form-control::placeholder {
+  color: #ccc;
+}
+.login-card .form-control:focus {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  box-shadow: none;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #00f, #f0f);
+  border: none;
+  padding: 0.75rem;
+  font-weight: bold;
+  color: #fff;
+}
+.btn-gradient:hover {
+  filter: brightness(1.2);
+}
+
+/* maintain previous card styles */
+.card.w-50 {
+  max-width: 500px;
+  min-width: 300px;     /* ensure enough horizontal space on narrow screens */
+  width: 100%;          /* allow expansion within parent */
+}
+
+/* prevent temperature and title from breaking into multiple lines */
+.card .display-4,
+.card .card-title {
+  white-space: nowrap;
+}
+
+.container {
+  margin-top: 1rem;
+}
+
+/* center forms and cards on small screens */
+.form-control {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* table styling for admin products */
+.table {
+  margin-top: 1rem;
+}
+
+/* weather card adjustments */
+.card.w-50 {
+  max-width: 500px;
+  min-width: 300px;     /* ensure enough horizontal space on narrow screens */
+  width: 100%;          /* allow expansion within parent */
+}
+
+/* prevent temperature and title from breaking into multiple lines */
+.card .display-4,
+.card .card-title {
+  white-space: nowrap;
+}
+
+.read-the-docs {
+  color: #888;
+}
